@@ -1,3 +1,45 @@
-.rps-text {
-font-size: 2rem;
+input:invalid {
+border: red solid 0.4rem;
+}
+.rps-text{
+    padding-top: 1rem;
+}
+
+#overlay {
+    position: fixed;
+    display: none;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.651);
+    z-index: 2;
+    cursor: pointer;
+}
+
+#modal {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    position: relative;
+    top: 35%;
+    background-color: #b6e4c5;
+    box-shadow: 2px 2px 5px #89776b;
+    border-radius: 10px;
+    border: 1px solid #a08b7d;
+    width: 15rem;
+    margin: auto;
+    height: 7rem;
+    font-size: 1.1rem;
+    padding: 1rem 0.75rem;
+}
+
+#restart {
+    color: #fff;
+    box-shadow: 1px 1px 5px #332d26;
+    background-color: #5b4f48;
+    border: 1px solid #332d26;
+    border-radius: 5px;
+    font-size: 1.3rem;
+    padding: 0.5rem;
 }

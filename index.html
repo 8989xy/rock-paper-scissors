@@ -8,6 +8,41 @@
     <title>Rock Paper Scissors</title>
 </head>
 <body>
-   <div class="rps-text">Thanks for playing!</div>
+    <form id = "rpsform">
+        <input 
+        id ="rpsbox"
+        type="text" 
+        minlength="4"
+        maxlength="10"
+        placeholder="Enter rock/paper/scissors">
+        <input type ="submit" id="inputButton" value="Submit">
+    </form>
+<!--I initially had a'pattern' value on this form as rock|paper|scissors since it CAN check for strings 
+but because of the way I'm handling the form I can't make this case insensitive 
+so it will ONLY accept 'rock' 'paper' or 'scissors' not 'Rock', 'Paper', or 'Scissors'
+and it would be redundant since the function already converts it to lowercase and trims it-->
+    <div class = "rps-buttons">
+    <button id ="rockButton" value="rock">Rock</button>
+    <button id ="paperButton" value="paper">Paper</button>
+    <button id ="scissorsButton" value="scissors">Scissors</button>
+    </div>
+<div id = "result"></div>
+
+   <div class="rps-text">First to win 5 rounds wins the game. <br>
+    You can submit via clicking the button, typing, or pressing enter.<br>
+     The entry box will have a red border if the value you have entered is invalid.<br>
+     Enter rock, paper, or scissors only!<br></div>
+
+    <div id="overlay">
+        <div id="modal">
+            <p id="gameoutcome"></p>
+            <form id ="restartbutton">
+            <input type="button" id="restart" value ="restart">
+            </form>
+        </div>
+    </div>
+ <div class = "footer">
+         <div>Page made by <a href="https://github.com/8989xy">me</a>. </div>
+    </div>
 </body>
 </html>
